@@ -1,0 +1,16 @@
+{
+	"name": "adfdevcherontestproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "southindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "bbb00c54-122a-401e-93dd-6676e6f2e414",
+		"tenantId": "9d2ab47a-3938-48f7-a6e2-56f210aa2fbd"
+	}
+}

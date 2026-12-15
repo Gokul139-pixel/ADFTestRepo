@@ -1,0 +1,24 @@
+{
+	"name": "Testeventtrigger",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Stopped",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "PL_Testtrigger",
+					"type": "PipelineReference"
+				}
+			}
+		],
+		"type": "BlobEventsTrigger",
+		"typeProperties": {
+			"blobPathBeginsWith": "/sourcetriggertest/blobs/",
+			"ignoreEmptyBlobs": true,
+			"scope": "/subscriptions/4620dcdb-f7b6-420b-98bf-3f4210f4b263/resourceGroups/rgdevcheronproject/providers/Microsoft.Storage/storageAccounts/sadevsource",
+			"events": [
+				"Microsoft.Storage.BlobCreated"
+			]
+		}
+	}
+}
